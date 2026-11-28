@@ -1,0 +1,2 @@
+# Amazon-Daily-Sales-Revenue-Forecasting-Using-Time-Series-Analysis
+This project analyzes Amazon sales data and forecasts daily revenue using Time Series Analysis. It includes data preprocessing, EDA, stationarity testing (ADF), time series decomposition, and ARIMA modeling. Forecast performance is evaluated using MAE, RMSE, and MAPE to generate insights for sales planning and business decision-making.
